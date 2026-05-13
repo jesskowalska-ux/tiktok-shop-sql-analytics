@@ -1,0 +1,11 @@
+seller_name,category,total_orders,total_gmv,avg_rating,gmv_rank,seller_status
+"GlowLab Beauty","Beauty & Skincare",9,308.86,4.82,1,"Top Seller"
+"TrendWear UK",Fashion,5,254.94,3.75,2,"Good Seller"
+"FitFuel Nutrition","Health & Wellness",7,251.90,4.50,3,"Top Seller"
+SnackHQ,"Food & Beverage",7,180.81,3.29,4,"Needs Improvement"
+ActiveEdge,"Health & Wellness",5,143.94,4.50,5,"Top Seller"
+"CleanCo Home","Home & Cleaning",6,105.90,3.50,6,"Good Seller"
+"PetPal Supplies","Pet Care",5,93.94,3.50,7,"Good Seller"
+NaturalNest,"Beauty & Skincare",3,68.97,4.00,8,"Good Seller"
+"TeaTime Co","Food & Beverage",4,59.94,4.75,9,"Top Seller"
+SparkleClean,"Home & Cleaning",4,40.44,3.50,10,"Good Seller"

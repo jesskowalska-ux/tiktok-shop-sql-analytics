@@ -1,0 +1,21 @@
+customer_id,customer_name,city,region,total_orders,total_spent,first_order,last_order,customer_segment,days_active
+C001,"Sophie Turner",London,"South East",5,205.91,2024-01-05,2024-05-15,"Loyal Customer",131
+C005,"Mia Johnson",London,"South East",4,167.95,2024-02-01,2024-06-10,"Loyal Customer",130
+C003,"Emily Clarke",Birmingham,Midlands,3,131.95,2024-01-12,2024-04-25,"Returning Customer",104
+C002,"James Patel",Manchester,"North West",4,123.36,2024-01-08,2024-05-10,"Loyal Customer",123
+C008,"Oliver Smith",London,"South East",2,86.96,2024-02-18,2024-04-18,"Returning Customer",60
+C016,"Charlie White",Brighton,"South East",1,84.98,2024-04-20,2024-04-20,"One Time Customer",0
+C011,"Grace Moore",London,"South East",2,81.96,2024-03-12,2024-06-05,"Returning Customer",85
+C006,"Noah Williams",Bristol,"South West",2,50.97,2024-02-03,2024-04-10,"Returning Customer",67
+C009,"Amelia Davis",Liverpool,"North West",2,41.97,2024-03-01,2024-05-22,"Returning Customer",82
+C004,"Liam Hughes",Leeds,Yorkshire,2,40.95,2024-01-22,2024-06-01,"Returning Customer",131
+C007,"Isla Brown",Edinburgh,Scotland,2,32.97,2024-02-14,2024-05-20,"Returning Customer",96
+C010,"Harry Wilson",Cardiff,Wales,2,32.96,2024-03-05,2024-06-03,"Returning Customer",90
+C013,"Poppy Anderson",Sheffield,Yorkshire,1,29.99,2024-04-01,2024-04-01,"One Time Customer",0
+C012,"Jack Taylor",Newcastle,"North East",2,29.98,2024-03-18,2024-06-08,"Returning Customer",82
+C018,"Theo Martin",Cambridge,East,1,27.98,2024-05-06,2024-05-06,"One Time Customer",0
+C017,"Daisy Harris",Oxford,"South East",1,24.98,2024-05-01,2024-05-01,"One Time Customer",0
+C019,"Rosie Thompson",Bath,"South West",1,19.99,2024-05-12,2024-05-12,"One Time Customer",0
+C015,"Freya Jackson",Glasgow,Scotland,1,17.98,2024-04-14,2024-04-14,"One Time Customer",0
+C014,"Archie Thomas",London,"South East",1,14.48,2024-04-08,2024-04-08,"One Time Customer",0
+C020,"Freddie Garcia",London,"South East",1,12.99,2024-05-18,2024-05-18,"One Time Customer",0

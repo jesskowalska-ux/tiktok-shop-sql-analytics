@@ -1,0 +1,11 @@
+seller_id,seller_name,category,total_orders,gmv,avg_rating,fulfilment_rate,health_score,status
+S001,"GlowLab Beauty","Beauty & Skincare",9,308.86,4.82,92.3,93.5,Healthy
+S003,"FitFuel Nutrition","Health & Wellness",7,251.90,4.50,90.0,86.0,Healthy
+S007,"TeaTime Co","Food & Beverage",4,59.94,4.75,100.0,86.0,Healthy
+S004,"CleanCo Home","Home & Cleaning",6,105.90,3.50,100.0,80.0,Monitor
+S006,"PetPal Supplies","Pet Care",5,93.94,3.50,100.0,78.0,Monitor
+S009,ActiveEdge,"Health & Wellness",5,143.94,4.50,66.7,72.7,"At Risk"
+S002,SnackHQ,"Food & Beverage",7,180.81,3.29,77.8,71.4,"At Risk"
+S005,"TrendWear UK",Fashion,5,254.94,3.75,66.7,66.7,"At Risk"
+S010,SparkleClean,"Home & Cleaning",4,40.44,3.50,75.0,66.0,"At Risk"
+S008,NaturalNest,"Beauty & Skincare",3,68.97,4.00,66.7,64.7,"At Risk"
